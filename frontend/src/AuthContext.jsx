@@ -8,7 +8,7 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(!!getToken());
 
-  // on page load, if a token is saved, ask the server who we are
+  
   useEffect(() => {
     if (!getToken()) return;
     api('/profile')
